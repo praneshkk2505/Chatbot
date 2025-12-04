@@ -1,0 +1,172 @@
+2025-12-02T14:55:09.011Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent: [404 Not Found] models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T14:55:09.594Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent: [404 Not Found] models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T14:55:09.919Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent: [404 Not Found] models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T14:55:10.271Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent: [404 Not Found] models/gemini-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T14:59:52.199Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T14:59:53.068Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T14:59:54.536Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T14:59:55.655Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent: [404 Not Found] models/gemini-1.5-flash is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T15:03:40.786Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.0-pro:generateContent: [404 Not Found] models/gemini-1.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T15:03:41.284Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.0-pro:generateContent: [404 Not Found] models/gemini-1.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T15:03:41.611Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.0-pro:generateContent: [404 Not Found] models/gemini-1.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T15:03:42.006Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/gemini-1.0-pro:generateContent: [404 Not Found] models/gemini-1.0-pro is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T15:16:45.253Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1/models/gemini-pro:generateContent: [404 Not Found] models/gemini-pro is not found for API version v1, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T15:16:45.908Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1/models/gemini-pro:generateContent: [404 Not Found] models/gemini-pro is not found for API version v1, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T15:16:46.577Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1/models/gemini-pro:generateContent: [404 Not Found] models/gemini-pro is not found for API version v1, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T15:16:47.253Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1/models/gemini-pro:generateContent: [404 Not Found] models/gemini-pro is not found for API version v1, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+{
+  "status": 404,
+  "statusText": "Not Found",
+  "attemptNumber": 1,
+  "retriesLeft": 6
+}
+
+2025-12-02T15:52:16.823Z - RAG Error: Error: [GoogleGenerativeAI Error]: Error fetching from https://generativelanguage.googleapis.com/v1beta/models/embedding-001:embedContent: [429 Too Many Requests] You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://ai.google.dev/gemini-api/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/usage?tab=rate-limit. 
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0
+* Quota exceeded for metric: generativelanguage.googleapis.com/embed_content_free_tier_requests, limit: 0 [{"@type":"type.googleapis.com/google.rpc.Help","links":[{"description":"Learn more about Gemini API quotas","url":"https://ai.google.dev/gemini-api/docs/rate-limits"}]},{"@type":"type.googleapis.com/google.rpc.QuotaFailure","violations":[{"quotaMetric":"generativelanguage.googleapis.com/embed_content_free_tier_requests","quotaId":"EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"},{"quotaMetric":"generativelanguage.googleapis.com/embed_content_free_tier_requests","quotaId":"EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"},{"quotaMetric":"generativelanguage.googleapis.com/embed_content_free_tier_requests","quotaId":"EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"},{"quotaMetric":"generativelanguage.googleapis.com/embed_content_free_tier_requests","quotaId":"EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"}]}]
+{
+  "status": 429,
+  "statusText": "Too Many Requests",
+  "errorDetails": [
+    {
+      "@type": "type.googleapis.com/google.rpc.Help",
+      "links": [
+        {
+          "description": "Learn more about Gemini API quotas",
+          "url": "https://ai.google.dev/gemini-api/docs/rate-limits"
+        }
+      ]
+    },
+    {
+      "@type": "type.googleapis.com/google.rpc.QuotaFailure",
+      "violations": [
+        {
+          "quotaMetric": "generativelanguage.googleapis.com/embed_content_free_tier_requests",
+          "quotaId": "EmbedContentRequestsPerDayPerProjectPerModel-FreeTier"
+        },
+        {
+          "quotaMetric": "generativelanguage.googleapis.com/embed_content_free_tier_requests",
+          "quotaId": "EmbedContentRequestsPerMinutePerProjectPerModel-FreeTier"
+        },
+        {
+          "quotaMetric": "generativelanguage.googleapis.com/embed_content_free_tier_requests",
+          "quotaId": "EmbedContentRequestsPerMinutePerUserPerProjectPerModel-FreeTier"
+        },
+        {
+          "quotaMetric": "generativelanguage.googleapis.com/embed_content_free_tier_requests",
+          "quotaId": "EmbedContentRequestsPerDayPerUserPerProjectPerModel-FreeTier"
+        }
+      ]
+    }
+  ],
+  "attemptNumber": 7,
+  "retriesLeft": 0
+}
+
